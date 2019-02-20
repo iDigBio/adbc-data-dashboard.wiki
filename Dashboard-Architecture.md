@@ -10,9 +10,9 @@ The following technology stack has been used to create the dashboard:
 
 ## User Interface:
 
-* [shiny](https://CRAN.R-project.org/package=shiny
-* [plotly](https://CRAN.R-project.org/package=plotly
-* [shinydashboard](https://CRAN.R-project.org/package=shinydashboard
+* [shiny](https://CRAN.R-project.org/package=shiny)
+* [plotly](https://CRAN.R-project.org/package=plotly)
+* [shinydashboard](https://CRAN.R-project.org/package=shinydashboard)
 
 ## Hosting:
 
