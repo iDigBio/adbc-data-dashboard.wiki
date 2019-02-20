@@ -17,3 +17,13 @@ The following technology stack has been used to create the dashboard:
 ## Hosting:
 
 * [shinyapps.io](https://www.shinyapps.io/)
+
+## Other iDigBio Dashboards/projects using these technologies:
+
+### WeDigBio
+* [WeDigBio 2018](https://idigbio.shinyapps.io/wedigbio-2018/)
+* [WeDigBio 2017](https://idigbio.shinyapps.io/wedigbio-2017/)
+* [WeDigBio 2016](https://idigbio.shinyapps.io/wedigbio-2016/) 
+
+### FishFindR
+* [FishFindR.net](fishfindr.net)
