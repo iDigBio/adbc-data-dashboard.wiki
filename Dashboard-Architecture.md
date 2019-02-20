@@ -1,19 +1,19 @@
 The following technology stack has been used to create the dashboard: 
 
-Analysis:
+## Analysis:
 
-R
-ridigbio
-dplyr
-jsonlite
+* R
+* ridigbio
+* dplyr
+* jsonlite
 
 
-User Interface:
+## User Interface:
 
-shiny
-plotly
-shinydashboard
+* shiny
+* plotly
+* shinydashboard
 
-Hosting:
+## Hosting:
 
-shinyapps.io
+* shinyapps.io
